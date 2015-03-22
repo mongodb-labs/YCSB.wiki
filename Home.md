@@ -18,3 +18,5 @@ As its options the workload takes all the standard YCSB options, plus:
     - original YCSB passed them one at a time, simulate that behavior with `-p batchsize=1`
 - mongodb.maxconnections is ignored 
 - connectionsPerHost is always set to number of threads (-threads)
+
+If you have any questions or suggestions, please post them to [MongoDB-user Google Group](https://groups.google.com/forum/#!forum/mongodb-user).
