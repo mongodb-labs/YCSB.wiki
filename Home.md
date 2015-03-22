@@ -14,8 +14,7 @@ As its options the workload takes all the standard YCSB options, plus:
 
 - mongodb.url can be either standard name of host:port or the full [MongoDB URI connection string](http://docs.mongodb.org/manual/reference/connection-string/).
 - batchsize specifies how many documents per insert should be passed to MongoDB. 
-    - default is 100
-    - original YCSB passed them one at a time, simulate that behavior with `-p batchsize=1`
+    - default is 1 to match original which passed them one at a time; change with `-p batchsize=100`
 - mongodb.maxconnections is ignored 
 - connectionsPerHost is always set to number of threads (-threads)
 
